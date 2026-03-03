@@ -1,9 +1,9 @@
 import type { IconMap, SocialLink, Site } from '@/types'
 
 export const SITE: Site = {
-  title: 'Your Blog Name',
+  title: 'Andrew\'s Tech Blog',
   description:
-    'A brief description of your blog. This will be used in meta tags and social sharing.',
+    'Blog about tech and latest trends in the industry. Written by Andrew.',
   href: 'https://yourdomain.com',
   author: 'your-author-id',
   locale: 'en-US',

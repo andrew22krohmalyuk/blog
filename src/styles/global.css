@@ -61,10 +61,17 @@
 }
 
 [data-theme='dark'] {
-  --background: hsl(0 0% 11.1%);
-  --header-background: hsl(0 0% 2.2%);
+  /*--background: hsl(0 0% 11.1%);*/
+  --background: oklch(23.64% .0045 248);
+
+  /*--header-background: hsl(0 0% 2.2%);*/
+  --header-background: oklch(23.64% .0045 248);
+
   --foreground: hsl(0 0% 95%);
-  --primary: hsl(214 95% 62%);
+
+  /*--primary: hsl(214 95% 62%);*/
+  --primary: oklch(70.91% .1415 163.7);
+
   --primary-foreground: hsl(0 0% 9%);
   --secondary: hsl(0 0% 18.9%);
   --secondary-foreground: hsl(0 0% 98%);
@@ -96,7 +103,7 @@
   /* Prevent layout shifts during view transitions */
   ::view-transition-old(root),
   ::view-transition-new(root) {
-    animation-duration: 0.2s;
+    animation-duration: 0s;
   }
 
   /* Ensure stable font rendering to prevent layout shifts */
@@ -118,7 +125,7 @@
   a:focus-visible:not([class*='focus-visible']):not([class*='ring']) {
     @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
   }
-  
+
   /* Remove default browser outline - components handle their own focus styles */
   button:focus,
   input:focus,
@@ -126,7 +133,7 @@
   select:focus {
     outline: none;
   }
-  
+
   /* Remove all default input styling that might cause visible rectangles */
   input[type="text"],
   input[type="search"] {
@@ -134,7 +141,7 @@
     outline: none !important;
     box-shadow: none !important;
   }
-  
+
   input[type="text"]:not(:focus-visible),
   input[type="search"]:not(:focus-visible) {
     border: none !important;
